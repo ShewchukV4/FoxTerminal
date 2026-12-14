@@ -147,7 +147,7 @@ function Get-YtmLogoPath {
         if (-not [string]::IsNullOrWhiteSpace($p) -and (Test-Path $p)) { return $p }
     } catch { }
     # Default: logo image provided in this workspace
-    $default = "%USERPROFILE%\.cursor\projects\c-Users-user-Desktop-FireFoxBot\assets\c__Users_user_AppData_Roaming_Cursor_User_workspaceStorage_73229aac142b6c316796ae936ef792fe_images_Screenshot_2026-02-13_225129-8ddc5a18-1f9c-4636-9f52-2fe1a10ec02b.png"
+    $default = "$env:USERPROFILE\.cursor\projects\c-Users-user-Desktop-FireFoxBot\assets\c__Users_user_AppData_Roaming_Cursor_User_workspaceStorage_73229aac142b6c316796ae936ef792fe_images_Screenshot_2026-02-13_225129-8ddc5a18-1f9c-4636-9f52-2fe1a10ec02b.png"
     if (Test-Path $default) { return $default }
     return $null
 }

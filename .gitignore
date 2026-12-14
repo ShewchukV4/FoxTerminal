@@ -50,3 +50,11 @@ FoxTerminalApp/**/obj/
 *github-recovery-codes*
 **/GITHUB/github-recovery-codes.txt
 
+############################
+# Personal local data - never commit
+############################
+cmd/users.json
+**/users.json
+**/tg_bindings.json
+__pycache__/
+*.pyc

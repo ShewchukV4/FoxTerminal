@@ -191,7 +191,7 @@ if ($script:SpiderMode) {
     $artTargetWidth = [Math]::Min(112, [Math]::Max(36, $script:SwWinW - 8))
 } else {
     $bundledFox = Join-Path $foxRoot "FoxTerminal\assets\fox.png"
-    $legacyFox = "%USERPROFILE%\.cursor\projects\c-Users-user-Desktop-FireFoxBot\assets\c__Users_user_AppData_Roaming_Cursor_User_workspaceStorage_73229aac142b6c316796ae936ef792fe_images_image-09a73897-eaff-441b-94d6-e769a3f93cf5.png"
+    $legacyFox = "$env:USERPROFILE\.cursor\projects\c-Users-user-Desktop-FireFoxBot\assets\c__Users_user_AppData_Roaming_Cursor_User_workspaceStorage_73229aac142b6c316796ae936ef792fe_images_image-09a73897-eaff-441b-94d6-e769a3f93cf5.png"
     if (Test-Path -LiteralPath $bundledFox) {
         $defaultImagePath = $bundledFox
     } else {

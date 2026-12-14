@@ -31,13 +31,13 @@ function Resolve-ArthasImagePath([string]$variant) {
         $candidates = @(
             $env:FOXTERM_ARTHAS_LIGHT_IMAGE,
             (Join-Path $foxRoot "FoxTerminal\assets\arthas-light.png"),
-            "%USERPROFILE%\.cursor\projects\c-Users-user-Desktop-FireFoxBot\assets\c__Users_user_AppData_Roaming_Cursor_User_workspaceStorage_73229aac142b6c316796ae936ef792fe_images_image-2c33b40a-2d6a-4966-9857-e2b773206daa.png"
+            "$env:USERPROFILE\.cursor\projects\c-Users-user-Desktop-FireFoxBot\assets\c__Users_user_AppData_Roaming_Cursor_User_workspaceStorage_73229aac142b6c316796ae936ef792fe_images_image-2c33b40a-2d6a-4966-9857-e2b773206daa.png"
         )
     } else {
         $candidates = @(
             $env:FOXTERM_ARTHAS_DARK_IMAGE,
             (Join-Path $foxRoot "FoxTerminal\assets\arthas-dark.png"),
-            "%USERPROFILE%\.cursor\projects\c-Users-user-Desktop-FireFoxBot\assets\c__Users_user_AppData_Roaming_Cursor_User_workspaceStorage_73229aac142b6c316796ae936ef792fe_images_image-206ef388-bbab-4df9-b7f6-99f1076baa75.png"
+            "$env:USERPROFILE\.cursor\projects\c-Users-user-Desktop-FireFoxBot\assets\c__Users_user_AppData_Roaming_Cursor_User_workspaceStorage_73229aac142b6c316796ae936ef792fe_images_image-206ef388-bbab-4df9-b7f6-99f1076baa75.png"
         )
     }
 

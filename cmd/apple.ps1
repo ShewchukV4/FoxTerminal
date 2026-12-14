@@ -26,8 +26,8 @@ function Resolve-AppleImagePath([string]$requested) {
     $candidates = @(
         (Join-Path $root "FoxTerminal\assets\dnote-scene.png"),
         (Join-Path $root "FoxTerminal\assets\dnote-scene.jpg"),
-        "%USERPROFILE%\.cursor\projects\c-Users-user-Desktop-FireFoxBot\assets\c__Users_user_AppData_Roaming_Cursor_User_workspaceStorage_73229aac142b6c316796ae936ef792fe_images_image-0a774970-2d0d-41bf-bdb0-49030642ae8a.png",
-        "%USERPROFILE%\.cursor\projects\c-Users-user-Desktop-FireFoxBot\assets\c__Users_user_AppData_Roaming_Cursor_User_workspaceStorage_73229aac142b6c316796ae936ef792fe_images_image-a37bda16-320e-4a60-9338-a725feb8f448.png"
+        "$env:USERPROFILE\.cursor\projects\c-Users-user-Desktop-FireFoxBot\assets\c__Users_user_AppData_Roaming_Cursor_User_workspaceStorage_73229aac142b6c316796ae936ef792fe_images_image-0a774970-2d0d-41bf-bdb0-49030642ae8a.png",
+        "$env:USERPROFILE\.cursor\projects\c-Users-user-Desktop-FireFoxBot\assets\c__Users_user_AppData_Roaming_Cursor_User_workspaceStorage_73229aac142b6c316796ae936ef792fe_images_image-a37bda16-320e-4a60-9338-a725feb8f448.png"
     )
     foreach ($p in $candidates) {
         if (Test-Path -LiteralPath $p) { return $p }

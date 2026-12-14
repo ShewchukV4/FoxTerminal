@@ -135,7 +135,7 @@ function Get-SpotifyIconPath {
         return $env:FOXTERM_SPOTIFY_ICON
     }
     # Default: the image you provided most recently in this workspace
-    return "%USERPROFILE%\.cursor\projects\c-Users-user-Desktop-FireFoxBot\assets\c__Users_user_AppData_Roaming_Cursor_User_workspaceStorage_73229aac142b6c316796ae936ef792fe_images_image-19c5a3a4-5832-445f-8045-1e871423f62f.png"
+    return "$env:USERPROFILE\.cursor\projects\c-Users-user-Desktop-FireFoxBot\assets\c__Users_user_AppData_Roaming_Cursor_User_workspaceStorage_73229aac142b6c316796ae936ef792fe_images_image-19c5a3a4-5832-445f-8045-1e871423f62f.png"
 }
 
 function Get-AsciiArtData([string]$path, [int]$targetWidth, [double]$charAspect) {
